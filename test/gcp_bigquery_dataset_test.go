@@ -15,6 +15,8 @@ import (
 )
 
 func TestGCPBigQueryDataset(t *testing.T) {
+	t.Parallel()
+
 	projectName := os.Getenv("TF_VAR_google_project")
 	credentials := os.Getenv("TF_VAR_google_credentials")
 
