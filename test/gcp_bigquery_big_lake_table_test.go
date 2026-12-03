@@ -12,6 +12,8 @@ import (
 )
 
 func TestGCPBigQueryBigLakeTable(t *testing.T) {
+	t.Parallel()
+
 	formatToTableName := map[string]string{
 		"AVRO":                   "avro_big_lake_table",
 		"CSV":                    "csv_big_lake_table",
