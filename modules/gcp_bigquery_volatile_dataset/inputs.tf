@@ -1,8 +1,3 @@
-variable "google_project" {
-  type        = string
-  description = "GCP project name that this dataset will be creating in."
-}
-
 variable "name" {
   type        = string
   description = "A descriptive name for the dataset"

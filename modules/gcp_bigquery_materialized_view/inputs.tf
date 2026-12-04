@@ -13,6 +13,8 @@ variable "dataset_encryption_key_name" {
   type        = string
 }
 
+# Unused, kept because a caller (data-warehouse) still passes it.
+# tflint-ignore: terraform_unused_declarations
 variable "description" {
   type        = string
   description = "The field description."
