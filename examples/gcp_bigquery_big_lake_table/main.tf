@@ -1,4 +1,6 @@
 terraform {
+  required_version = ">= 1.3"
+
   required_providers {
     google = {
       source  = "hashicorp/google"
@@ -7,6 +9,10 @@ terraform {
     random = {
       source  = "hashicorp/random"
       version = ">= 3.1.2"
+    }
+    time = {
+      source  = "hashicorp/time"
+      version = ">= 0.14"
     }
   }
 }
